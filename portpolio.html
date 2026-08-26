@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <style>
+        :root {
+            --primary-color: #0969da;
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --border-color: #30363d;
+            --text-color: #c9d1d9;
+            --heading-color: #f0f6fc;
+            --accent-color: #238636;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .profile-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1f6feb, #238636);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: white;
+            margin: 0 auto 20px auto;
+            border: 3px solid var(--border-color);
+        }
+
+        h1 {
+            color: var(--heading-color);
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #8b949e;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .badges {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            background-color: #21262d;
+            border: 1px solid var(--border-color);
+            color: var(--heading-color);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .section {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 24px 32px;
+            margin-bottom: 24px;
+        }
+
+        h2 {
+            color: var(--heading-color);
+            font-size: 1.3rem;
+            margin-bottom: 16px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 12px;
+        }
+
+        li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 10px;
+            transition: background 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #2ea043;
+        }
+
+        footer {
+            text-align: center;
+            color: #8b949e;
+            font-size: 0.875rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header Profile Card -->
+        <div class="profile-card">
+            <div class="avatar">👩‍💻</div>
+            <h1>IT Professional</h1>
+            <p class="subtitle">Metrics & Audit Documentation Specialist | Azure & Java Enthusiast</p>
+            <div class="badges">
+                <span class="badge">Microsoft Azure</span>
+                <span class="badge">Java 17+</span>
+                <span class="badge">Process Automation</span>
+                <span class="badge">Project Coordination</span>
+            </div>
+            <a href="https://github.com" class="btn" target="_blank">View GitHub Profile</a>
+        </div>
+
+        <!-- About Section -->
+        <div class="section">
+            <h2>About Me</h2>
+            <p>I am an IT professional specializing in metrics documentation, process tracking, and project coordination. Focused on implementing workflow automation and cloud infrastructure management to optimize technical processes.</p>
+        </div>
+
+        <!-- Technical Skills Section -->
+        <div class="section">
+            <h2>Technical Skills & Expertise</h2>
+            <ul>
+                <li><strong>Cloud Solutions:</strong> Microsoft Azure Administration (AZ-104)</li>
+                <li><strong>Programming:</strong> Java Development (Inheritance, Polymorphism, JDK 17+ Features)</li>
+                <li><strong>Operations:</strong> SLA Adherence, Metrics Tracking, Audit Documentation, & Internal Testing Coordination</li>
+                <li><strong>Workflow:</strong> Process Automation & Status Reporting</li>
+            </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="section">
+            <h2>Get in Touch</h2>
+            <p>Interested in collaborating or discussing cloud solutions, automation, and project metrics? Feel free to connect!</p>
+        </div>
+
+        <footer>
+            <p>© 2026 Hosted on GitHub Pages</p>
+        </footer>
+    </div>
+
+</body>
+</html>
